@@ -1,0 +1,22 @@
+# Compiled executables
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+
+# Rust build artifacts
+target/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
